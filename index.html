@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro da PetShop</h1>
+
+        <form id="formAnimal">
+
+            <label>Nome do Pet:</label>
+            <input type="text" id="name" required>
+
+            <label>Tipo:</label>
+            <input type="text" id="tipo" step="0.01" required>
+
+            <label>Raça:</label>
+            <input type="text" id="raca" required>
+
+            <label>Idade:</label>
+            <input type="number" id="idade" required>
+
+            <label>Sexo:</label>
+            <input type="text" id="sexo" required>
+
+            <label>Nome do Tutor:</label>
+            <input type="text" id="tutorNome" required>
+
+            <label>Imagem do Pet:</label>
+            <input type="file" id="thumbnail" accept="image/*" hidden>
+
+            <button type="button" onclick="document.getElementById('thumbnail').click()">
+                Enviar Foto do Pet
+            </button>
+
+            <button type="submit">Salvar Cadastro</button>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
